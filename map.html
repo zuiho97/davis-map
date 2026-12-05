@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fb34b22c873d335188dec5f0e4a00eab {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fb34b22c873d335188dec5f0e4a00eab" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fb34b22c873d335188dec5f0e4a00eab = L.map(
+                "map_fb34b22c873d335188dec5f0e4a00eab",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b319b62ee70f9d0b41c71da04fbfdb4a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b319b62ee70f9d0b41c71da04fbfdb4a.addTo(map_fb34b22c873d335188dec5f0e4a00eab);
+        
+    
+            var marker_d1570bf97f2bec1e4a2e46c94ca2e4e4 = L.marker(
+                [38.5434, -121.7413],
+                {
+}
+            ).addTo(map_fb34b22c873d335188dec5f0e4a00eab);
+        
+    
+        var popup_48065dea5d5fe913fb0a24995a64a175 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_860f50da2fe051995a28ce92ac6b8149 = $(`<div id="html_860f50da2fe051995a28ce92ac6b8149" style="width: 100.0%; height: 100.0%;">Philz Coffee</div>`)[0];
+                popup_48065dea5d5fe913fb0a24995a64a175.setContent(html_860f50da2fe051995a28ce92ac6b8149);
+            
+        
+
+        marker_d1570bf97f2bec1e4a2e46c94ca2e4e4.bindPopup(popup_48065dea5d5fe913fb0a24995a64a175)
+        ;
+
+        
+    
+    
+            marker_d1570bf97f2bec1e4a2e46c94ca2e4e4.bindTooltip(
+                `<div>
+                     Philz Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2fb8895e6c4189c5850d46adae3557e9 = L.marker(
+                [38.5424, -121.741],
+                {
+}
+            ).addTo(map_fb34b22c873d335188dec5f0e4a00eab);
+        
+    
+        var popup_402a7f6136d53b2f55c1c89e91565ec0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97e1d02c56cad9761034aa8cc49363e0 = $(`<div id="html_97e1d02c56cad9761034aa8cc49363e0" style="width: 100.0%; height: 100.0%;">Yuchan Shokudo</div>`)[0];
+                popup_402a7f6136d53b2f55c1c89e91565ec0.setContent(html_97e1d02c56cad9761034aa8cc49363e0);
+            
+        
+
+        marker_2fb8895e6c4189c5850d46adae3557e9.bindPopup(popup_402a7f6136d53b2f55c1c89e91565ec0)
+        ;
+
+        
+    
+    
+            marker_2fb8895e6c4189c5850d46adae3557e9.bindTooltip(
+                `<div>
+                     Yuchan Shokudo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0d0eb165613b2a6136424e5ad4036df5 = L.marker(
+                [38.5469, -121.7396],
+                {
+}
+            ).addTo(map_fb34b22c873d335188dec5f0e4a00eab);
+        
+    
+        var popup_c183a36e99ce46b13c7acdda6a12b182 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cdd83c4ad504d022a427153d5cac254c = $(`<div id="html_cdd83c4ad504d022a427153d5cac254c" style="width: 100.0%; height: 100.0%;">Sit Lo Saigon</div>`)[0];
+                popup_c183a36e99ce46b13c7acdda6a12b182.setContent(html_cdd83c4ad504d022a427153d5cac254c);
+            
+        
+
+        marker_0d0eb165613b2a6136424e5ad4036df5.bindPopup(popup_c183a36e99ce46b13c7acdda6a12b182)
+        ;
+
+        
+    
+    
+            marker_0d0eb165613b2a6136424e5ad4036df5.bindTooltip(
+                `<div>
+                     Sit Lo Saigon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
